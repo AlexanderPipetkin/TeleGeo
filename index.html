@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Телеметрия</title>
+    <link rel="icon" href="static/icons/geo.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="page-title">Геооооо</h1>
+            <h1 class="page-description">А кто тут у нас?</h1>
+        </div>
+
+        <div class="geo-controls">
+            <button class="send-geo-btn" id="send-geo-btn">Отправить гео</button>
+            <button class="track-btn" id="track-btn" data-state="stop">Стоп запись</button>
+        </div>
+
+        <div class="clear-btn-container">
+            <button class="clear-btn" id="clear-points-btn">Очистить все точки</button>
+        </div>
+
+        <div class="points-container">
+            <ul id="points-list" class="points-list"></ul>
+        </div>
+
+        <div class="export-section">
+            <button class="export-btn" id="export-btn">Отправить данные</button>
+        </div>
+    </div>
+
+    <div id="toast" class="toast">Скопировано</div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
